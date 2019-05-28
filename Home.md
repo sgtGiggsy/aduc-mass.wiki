@@ -13,6 +13,7 @@ The name itself is self-explanatory. It can collect all users of a group, and le
 * Output the members of the group on the console
 * Save the members of the group into a csv file
 * Copy the members of the group into another group
+
 While ADUC does have a way to show every user of a group, we can neither save the list to a file, nor can copy them to another group, and both functions can come in handy several times.
 ## Query group memberships/attributes of a user
 Originally (I mean from v0.1 till v0.8) this function was the same as the one before it, just the other way around. Now it's a bit more complex. It can:
@@ -21,6 +22,7 @@ Originally (I mean from v0.1 till v0.8) this function was the same as the one be
 * Output these on the console
 * Save these into a csv file
 * Copy the group memberships to another user
+
 Once again, the first two is achievable in ADUC, but the saving into a csv isn't, neither does copying the memberships. Well, it's not entirely true, as when creating a new user we can copy the profile of an existing one, but that copies other attributes too, that we might don't want to. Also, we can't copy these to a user that already exist.
 ## Query memberships of every groups in an OU
 Another self-explanatory thing. Basically it does almost the same as the first function, except for it collects and saves the members of every group from an OU into separate csvs. It can't output the results on the console, as that would absolutely be useless, and it also can't copy the members to anywhere, as that also would be useless.
@@ -33,6 +35,7 @@ In the earlier versions they worked completely differently. I pre-set them with 
 * Active status
 * Last logon
 * Organizational Unit (OU)
+
 Contrary to the earlier version, choosing an OU is not compulsory anymore. It is still highly advised, but the program lets queries run on the whole Active Directory.
 Neither of these things are in ADUC, and they can make administrating the active directory way easier.
 In a future release adding custom attributes will be made available. Right now the function is written, but it doesn't work as I intended it to, so I turned it off, so it doesn't delay the release of next version of the program.
