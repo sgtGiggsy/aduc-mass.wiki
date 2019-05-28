@@ -20,3 +20,7 @@ In these cases, put ```$ErrorActionPreference = "Stop"``` in the try block befor
 It's not really a problem, just a little thing that can come in handy, and it took me a while to find how to do it.
 ### Solution
 ```[enumname]$value```
+
+# About object-oriented Powershell programming
+It's a bit larger topic, but I'll share only my personal insights about it. Keep it mind that I'm only learning programming at the moment.
+Judged by my experiences, object oriented approach doesn't always the best in Powershell. For some tasks it's undoubtedly the most efficient way, but in other cases, I found procedural way much simpler. Sure, you can use classes instead of functions, but most of the times functions mean a little less hassle. Therefore in cases where classes don't have adventage over functions, it's better to just stay with functions. During the course of writing this program, I ran into cases, where I needed only the functionality of a function, cases, where a class with its methods simplified, and made the code more efficient, and also cases, where there wasn't exactly a true adventage to either. I think if you need a general function, and not an object with its methods, it's pointless to stick to object oriented programming. You can do it that way, but it means a little more work for getting exactly the same result.
