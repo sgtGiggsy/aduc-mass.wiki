@@ -1,3 +1,6 @@
+## v0.9.3
+* Extended user and group search: From now on, the program is capable of recognizing partially entered samAccountNames. In case there are several objects with the same name fragment, the program gives a list about the matches, and an easy way to select the one we want to choose.
+
 ## v0.9.2
 * Bugfix: Logging system in Mass Modify now logs all unchangeable values, even if the first user in the CSV doesn't exist in the scope of the selected OU.
 
@@ -6,7 +9,7 @@
 * Bugfix: Check if exist function doesn't return true, if the checked object name exist in another type of object
 * Bugfix: Logging system in Mass Modify function now shows only the actual unchangeable attributes, not all the attributes before it too.
 * Bugfix: Program now actually exits, if the user choses to quit after Mass Modify, instead of just returning to the main menu.
-* New failsafe check: now the program checks if it can reach an Active Directory server, and doesn't let the user continue, if can't. With this, the possible errors that would come later can This behavior can be turned off by setting the `dont_check_ad value` to `true` in config.ini.
+* New failsafe check: now the program checks if it can reach an Active Directory server, and doesn't let the user continue, if can't. With this, the possible errors that would come later can be prevented. This behavior can be turned off by setting the `dont_check_ad value` to `true` in config.ini.
 * Little polishing of how Mass Modify function appears on console.
 
 ## v0.9
